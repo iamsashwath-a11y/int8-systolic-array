@@ -1,0 +1,7 @@
+run,period,die_um2,cell_um2,instances,setup_ns,hold_ns,power_mw,drc,lvs,antenna_pin,antenna_net,status
+pe_p10,10.0,33575.6596,10163.4976,1234,2.69,0.4,2.04,0,0,0,0,flow completed
+pe_p8,8.0,33575.6596,10049.6384,1263,0.98,0.41,2.55,0,0,2,2,flow completed
+sa_n2_p10,10.0,119874.1833,37968.9152,4694,2.71,0.35,5.73,0,0,14,13,flow completed
+sa_n2_p8,8.0,119874.1833,38350.5312,4779,1.07,0.35,7.31,0,0,15,15,flow completed
+sa_n4_p10,10.0,452234.2454,153826.2816,18694,2.79,0.31,19.3,0,0,90,84,flow completed
+sa_n4_p8,8.0,452234.2454,154292.9792,18721,0.98,0.31,24.2,0,0,66,61,flow completed
