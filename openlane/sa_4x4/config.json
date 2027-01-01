@@ -1,0 +1,12 @@
+{
+  "DESIGN_NAME": "sa_4x4",
+  "VERILOG_FILES": [
+    "dir::../../rtl/pe.v",
+    "dir::../../rtl/sa_4x4.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 10,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY": 0.45
+}
